@@ -38,6 +38,7 @@
     "lib/client.js",
     "src",
     "scripts",
+    "docs",
     "README.md",
     "LICENSE"
   ],

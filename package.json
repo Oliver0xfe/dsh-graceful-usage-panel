@@ -1,0 +1,72 @@
+{
+  "name": "dsh-graceful-usage-panel",
+  "version": "1.0.0",
+  "description": "优雅会话用量指示：在每轮已完成/已停止/处理失败/深度求索中正后方垂直对齐展示累计轮数、本轮步数与速率胶囊，将上下文用量移至模型选择器左侧并略微下移输入框，提供本轮与会话累计明细弹窗。",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "usage-panel",
+    "token-usage",
+    "context-meter"
+  ],
+  "author": "Oliver0xfe",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Oliver0xfe/dsh-graceful-usage-panel.git"
+  },
+  "homepage": "https://github.com/Oliver0xfe/dsh-graceful-usage-panel#readme",
+  "bugs": {
+    "url": "https://github.com/Oliver0xfe/dsh-graceful-usage-panel/issues"
+  },
+  "icon": "./icon.svg",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "icon.svg",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "lib/index.js",
+    "lib/client.js",
+    "src",
+    "scripts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.0"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ],
+      "external": [
+        "react",
+        "react/jsx-runtime",
+        "react-dom",
+        "@deepseek-ai/dsh-client-store",
+        "@deepseek-ai/dsh-client-ui-primitives/client",
+        "@deepseek-ai/dsh-token-meter/client"
+      ]
+    }
+  }
+}

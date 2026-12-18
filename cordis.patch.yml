@@ -1,0 +1,6 @@
+# 优雅会话用量指示（Graceful Usage Panel）
+# 覆盖每轮顶部 turn-process / turn-tail 与输入框下方 activity / usage 胶囊，
+# 在运行中「深度求索中」正后方挂载实时会话用量指示，并将上下文用量移至模型选择器左侧。
+- insert:
+    - id: graceful-usage-panel
+      name: 'dsh-graceful-usage-panel'

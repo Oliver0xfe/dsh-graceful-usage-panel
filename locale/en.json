@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Graceful Usage Indicator",
+    "description": "Displays aligned turn/step/speed usage pills beside each completed/stopped/failed/running status row, moves the context occupancy meter to the left of the model selector with a slightly lowered composer, and provides turn & session breakdown dialogs."
+  }
+}

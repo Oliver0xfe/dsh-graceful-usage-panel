@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1774" height="887" viewBox="0 0 1774 887">
+<rect width="1774" height="887" fill="#fbfbfd"/>
+<rect x="30" y="58" width="1668" height="741" rx="25" fill="#fff" stroke="#e2e3e7" stroke-width="2"/>
+<g font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" fill="#46474b" font-size="30">
+<text x="78" y="145">已工作 9 秒</text><text x="252" y="145" font-size="36">›</text>
+<text x="427" y="145">188 轮</text><text x="548" y="145">75 tok/s</text><text x="744" y="145">18.1M tok</text><text x="900" y="145">缓存命中 98%</text>
+<text x="78" y="400">已工作 1 分 24 秒</text><text x="339" y="400" font-size="36">›</text>
+<text x="447" y="400">142 轮</text><text x="567" y="400">78 tok/s</text><text x="750" y="400">17.4M tok</text><text x="926" y="400">缓存命中 94%</text>
+<text x="120" y="639">工作中 43 秒</text>
+<text x="434" y="639">192 轮</text><text x="549" y="639">78 tok/s</text><text x="751" y="639">18.2M tok</text><text x="920" y="639">缓存命中 98%</text>
+</g>
+<g font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="30" fill="#101114">
+<text x="78" y="228">已加上左侧 10px 间距与垂直居中，历史修改与正文内容保持一致边距。</text>
+<text x="78" y="485">当移动完成分割线时，左侧固定列宽依然让右侧用量字段持同一条垂直线。</text>
+<text x="78" y="726">第三条会话的示例内容，补齐与前两条一致的结构与排版。</text>
+</g>
+<g fill="none" stroke="#e5e6e9" stroke-width="2"><path d="M78 177H1659 M78 338H1659 M78 434H1659 M78 589H1659 M78 674H1659"/></g>
+<g fill="none" stroke="#60636a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M390 143a16 16 0 1 1 28 0 M403 139l8 -12"/>
+<path d="M395 396a16 16 0 1 1 28 0 M408 392l8 -12"/>
+<path d="M386 632a16 16 0 1 1 28 0 M399 628l8 -12"/>
+<rect x="698" y="121" width="27" height="27" rx="4"/><path d="M699 135H724 M699 141H724"/>
+<rect x="708" y="375" width="27" height="27" rx="4"/><path d="M709 389H734 M709 395H734"/>
+<rect x="709" y="611" width="27" height="27" rx="4"/><path d="M710 625H735 M710 631H735"/>
+<circle cx="90" cy="628" r="13" stroke="#ccd0d6"/><path d="M90 615a13 13 0 0 0 -13 13" stroke="#55585f"/>
+</g>
+</svg>
